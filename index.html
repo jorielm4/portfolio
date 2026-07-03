@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Léo Fontaine — Portfolio Étudiant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="projet.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">joriel<span>.</span>me</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero wrap" style="border-top:none;">
+  <p class="eyebrow">Étudiant en informatique · Promo 2026</p>
+  <h1>Je construis des choses,<br><em>j'apprends en le faisant.</em></h1>
+  <p class="lede">joriel me  — étudiant en licence informatique, curieux de développement web et de design d'interfaces. Voici quelques projets réalisés en cours et à côté.</p>
+  <div class="cta-row">
+    <a href="#projects" class="btn btn-fill">Voir mes projets</a>
+    <a href="CV_Joriel_Me.pdf" class="btn btn-outline" target="_blank">Télécharger mon CV</a>
+  </div>
+</section>
+
+<section class="wrap" id="about">
+  <p class="kicker">Chapitre 01</p>
+  <h2 class="reveal">À propos de moi</h2>
+  <div class="about-grid">
+    <div class="id-card reveal">
+      <div class="avatar">JM</div>
+      <dl>
+        <dt>Nom</dt><dd>joriel me</dd>
+        <dt>Filière</dt><dd>Licence Info, L3</dd>
+        <dt>Ville</dt><dd>Abidjan</dd>
+        <dt>Dispo</dt><dd>Stage — Sept. 2026</dd>
+      </dl>
+    </div>
+    <div class="about-text reveal">
+      <p>Je suis en <strong>troisième année de licence informatique</strong>, avec une préférence marquée pour le développement web et les interfaces bien pensées. J'aime comprendre comment un site fonctionne du serveur jusqu'au pixel affiché à l'écran.</p>
+      <p>En dehors des cours, je code des petits projets pour apprendre : un tracker d'habitudes, un bot Discord, une refonte de site associatif. Je cherche aujourd'hui un <strong>stage ou une alternance</strong> pour mettre ces compétences à l'épreuve en conditions réelles.</p>
+      <p>Curieux, méthodique, et plutôt du genre à finir ce qu'il commence — même si ça veut dire déboguer un CSS à minuit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <p class="kicker">Chapitre 02</p>
+  <h2 class="reveal">Relevé de compétences</h2>
+  <div class="transcript reveal">
+    <div class="transcript-row">
+      <span class="code">WEB</span>
+      <span>HTML / CSS / JavaScript</span>
+      <span class="bar-track"><span class="bar-fill" data-level="85"></span></span>
+    </div>
+    <div class="transcript-row">
+      <span class="code">PY</span>
+      <span>Python</span>
+      <span class="bar-track"><span class="bar-fill" data-level="75"></span></span>
+    </div>
+    <div class="transcript-row">
+      <span class="code">SQL</span>
+      <span>Bases de données (SQL)</span>
+      <span class="bar-track"><span class="bar-fill" data-level="60"></span></span>
+    </div>
+    <div class="transcript-row">
+      <span class="code">GIT</span>
+      <span>Git / GitHub</span>
+      <span class="bar-track"><span class="bar-fill" data-level="70"></span></span>
+    </div>
+    <div class="transcript-row">
+      <span class="code">FR/EN</span>
+      <span>Anglais professionnel</span>
+      <span class="bar-track"><span class="bar-fill" data-level="80"></span></span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="projects">
+  <p class="kicker">Chapitre 03</p>
+  <h2 class="reveal">Projets</h2>
+  <div class="project-grid">
+    <div class="project-card reveal">
+      <div class="tape"></div>
+      <h3>Tracker d'habitudes</h3>
+      <p>Appli web pour suivre des habitudes quotidiennes, avec graphiques de progression et stockage local.</p>
+      <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Chart.js</span></div>
+      <div class="links"><a href="#">Voir le code →</a></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="tape"></div>
+      <h3>Site pour association étudiante</h3>
+      <p>Refonte complète du site vitrine du BDE : nouvelle identité visuelle, formulaire de contact, responsive.</p>
+      <div class="tag-row"><span class="tag">HTML/CSS</span><span class="tag">PHP</span></div>
+      <div class="links"><a href="#">Voir le site →</a></div>
+    </div>
+    <div class="project-card reveal">
+      <div class="tape"></div>
+      <h3>Bot Discord de révisions</h3>
+      <p>Bot qui envoie des quiz de révision programmés à un serveur Discord de promo, avec suivi des scores.</p>
+      <div class="tag-row"><span class="tag">Python</span><span class="tag">discord.py</span></div>
+      <div class="links"><a href="#">Voir le code →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="contact" style="border-top:none; padding-top:0;">
+  <div class="contact-box reveal">
+    <h2>Discutons</h2>
+    <p>Ouvert aux stages, alternances et petites missions freelance. N'hésite pas à me contacter directement.</p>
+    <div class="contact-links">
+      <a href="mailto:jorielme@example.com">jorielme@example.com</a>
+      <a href="CV_Joriel_Me.pdf.jpeg" target="_blank" style="font-weight: bold; text-decoration: underline;">Voir mon CV</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>©️ 2026 joriel me — fait avec HTML, CSS &amp; JS</footer>
+
+<script src="projet.js"></script>
+</body>
+</html>
